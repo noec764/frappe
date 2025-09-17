@@ -505,10 +505,11 @@ def serve(
 		int(port),
 		application,
 		exclude_patterns=["test_*"],
-		use_reloader=False if in_test_env else not no_reload,
+		use_reloader=True,
 		use_debugger=not in_test_env,
 		use_evalex=not in_test_env,
 		threaded=not no_threading,
+		reloader_type="stat",
 	)
 
 

@@ -347,7 +347,6 @@ def get_external_links(doctype, name, links):
 		filters.update(dynamic_link_filters)
 
 	total_count = get_doc_count(doctype, filters)
-
 	open_count = 0
 	if open_count_filters := get_filters_for(doctype):
 		filters.update(open_count_filters)
